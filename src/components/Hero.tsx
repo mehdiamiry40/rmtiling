@@ -54,7 +54,7 @@ export function Hero() {
           <span className="text-base text-white/88">
             or{" "}
             <a href={site.bookingHref} className="underline decoration-white underline-offset-2 hover:text-white">
-              get a free quote
+              request a free quote
             </a>
           </span>
         </div>
